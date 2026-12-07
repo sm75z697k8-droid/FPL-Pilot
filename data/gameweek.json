@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://fantasy.premierleague.com/api/events/",
-  "fetched_at": "2026-12-07T02:39:25.371170Z",
+  "fetched_at": "2026-12-07T13:45:58.823497Z",
   "events": [
     {
       "id": 1,
@@ -113,7 +113,7 @@
       "deadline_time": "2026-12-05T11:00:00Z",
       "is_current": true,
       "is_next": false,
-      "finished": false
+      "finished": true
     },
     {
       "id": 15,
