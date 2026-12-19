@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://fantasy.premierleague.com/api/events/",
-  "fetched_at": "2026-12-19T08:02:50.454651Z",
+  "fetched_at": "2026-12-19T14:18:02.885799Z",
   "events": [
     {
       "id": 1,
@@ -119,7 +119,7 @@
       "id": 15,
       "name": "Gameweek 15",
       "deadline_time": "2026-12-12T13:30:00Z",
-      "is_current": true,
+      "is_current": false,
       "is_next": false,
       "finished": true
     },
@@ -127,8 +127,8 @@
       "id": 16,
       "name": "Gameweek 16",
       "deadline_time": "2026-12-19T11:00:00Z",
-      "is_current": false,
-      "is_next": true,
+      "is_current": true,
+      "is_next": false,
       "finished": false
     },
     {
@@ -136,7 +136,7 @@
       "name": "Gameweek 17",
       "deadline_time": "2026-12-26T11:00:00Z",
       "is_current": false,
-      "is_next": false,
+      "is_next": true,
       "finished": false
     },
     {
