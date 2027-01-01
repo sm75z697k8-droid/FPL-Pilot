@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "https://fantasy.premierleague.com/api/events/",
-  "fetched_at": "2027-01-01T11:21:14.257774Z",
+  "fetched_at": "2027-01-01T19:58:59.322946Z",
   "events": [
     {
       "id": 1,
@@ -143,7 +143,7 @@
       "id": 18,
       "name": "Gameweek 18",
       "deadline_time": "2026-12-29T18:00:00Z",
-      "is_current": true,
+      "is_current": false,
       "is_next": false,
       "finished": true
     },
@@ -151,8 +151,8 @@
       "id": 19,
       "name": "Gameweek 19",
       "deadline_time": "2027-01-01T18:30:00Z",
-      "is_current": false,
-      "is_next": true,
+      "is_current": true,
+      "is_next": false,
       "finished": false
     },
     {
@@ -160,7 +160,7 @@
       "name": "Gameweek 20",
       "deadline_time": "2027-01-05T18:00:00Z",
       "is_current": false,
-      "is_next": false,
+      "is_next": true,
       "finished": false
     },
     {
